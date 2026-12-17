@@ -52,6 +52,7 @@ author_profile: true
 | Conference | Years |
 |------------|-------|
 | KDD | 2023 |
+| WWW | 2027 |
 | AAAI | 2023 |
 | IJCAI | 2023, 2024 |
 | SDM | 2024 |
