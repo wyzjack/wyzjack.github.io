@@ -11,6 +11,21 @@ Full list can be found on my [Google Scholar](https://scholar.google.com/citatio
 
 ## Conference Papers
 
+**Beyond Thinking: Imagining in 360° for Humanoid Visual Search**  
+Jingdong Zhang, **Yizhou Wang**, Zhengzhong Tu, Xin Li, Wenping Wang and Xiaohang Zhan  
+*Conference on Neural Information Processing Systems (**NeurIPS**)*, 2026  
+[[Paper](https://arxiv.org/pdf/2605.09146)] [[Code](https://github.com/Evergreen0929/Imagining360)] [[Project](https://evergreen0929.github.io/projects/imagining360.html)]
+
+**Inline Critic Steers Image Editing**  
+Weitai Kang, Xiaohang Zhan, **Yizhou Wang**, Mang Tik Chiu, Jason Kuen, Kangning Liu and Yan Yan  
+*Conference on Neural Information Processing Systems (**NeurIPS**)*, 2026  
+[[Paper](https://arxiv.org/pdf/2605.12724)]
+
+**RefineTok: Scale-Wise Tokenization for Progressive Visual Refinement**  
+Yitian Zhang, Long Mai, **Yizhou Wang** and Yun Fu  
+*Conference on Neural Information Processing Systems (**NeurIPS**)*, 2026  
+[[Paper](https://openreview.net/forum?id=Lqj3ggQn8V)]
+
 **Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models**  
 Yiyang Huang, Zhaowen Wang, Simon Jenni, Jing Shi, Yitian Zhang, **Yizhou Wang** and Yun Fu  
 *European Conference on Computer Vision (**ECCV**)*, 2026  
@@ -167,10 +182,6 @@ Major Revision at *TPAMI*
 **Rethinking Adam: A Twofold Exponential Moving Average Approach**  
 **Yizhou Wang**\*, Yue Kang\*, Can Qin, Huan Wang, Yi Xu, Yulun Zhang and Yun Fu  
 [[arXiv](https://arxiv.org/pdf/2106.11514.pdf)] [[Code](https://github.com/wyzjack/AdaM3)]
-
-**Beyond Thinking: Imagining in 360 for Humanoid Visual Search**   
-Jingdong Zhang, **Yizhou Wang**, Zhengzhong Tu, Xin Li, Wenping Wang and Xiaohang Zhan   
-[[arXiv](https://arxiv.org/abs/2605.09146)]  
 
 **Trajectory Prediction Meets Large Language Models: A Survey**  
 Yi Xu, Ruining Yang, Yitian Zhang, **Yizhou Wang**, Jianglin Lu, Mingyuan Zhang, Lili Su, Yun Fu  

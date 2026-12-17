@@ -41,6 +41,7 @@ I want AI that stays under human control. Agents should not leave the sandbox th
     <p class="research-links">
       <a class="link-chip" href="https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/remove-related-elements.html"><i class="fas fa-bullhorn" aria-hidden="true"></i> Remove Tool of Photoshop</a>
       <a class="link-chip" href="https://aclanthology.org/2026.acl-long.2155.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> LLMs for visual segmentation</a>
+      <a class="link-chip" href="https://arxiv.org/pdf/2605.12724"><i class="fas fa-file-pdf" aria-hidden="true"></i> Inline Critic</a>
       <a class="link-chip" href="https://arxiv.org/pdf/2511.14183"><i class="fas fa-file-pdf" aria-hidden="true"></i> UniSER</a>
     </p>
   </div>
