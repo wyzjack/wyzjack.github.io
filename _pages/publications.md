@@ -201,5 +201,5 @@ Under review
 **Human Activity Recognition and Anomaly Detection---4th International Workshop, DL-HAR 2024, and First International Workshop, ADFM 2024, Held in Conjunction with IJCAI 2024, Jeju, South Korea, August 3–9, 2024, Revised Selected Papers**  
 Kuan-Chuan Peng, **Yizhou Wang**, Ziyue Li, Zhenghua Chen, Jianfei Yang, Sungho Suh, Min Wu (Editors)  
 *Part of the book series: Communications in Computer and Information Science (CCIS, volume 2201)*  
-*Included in IJCAI 2024 conference proceedings*  
+*Workshop proceedings, held in conjunction with IJCAI 2024*  
 [[Book](https://link.springer.com/book/10.1007/978-981-97-9003-6)]
