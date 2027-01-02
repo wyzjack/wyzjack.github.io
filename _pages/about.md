@@ -87,7 +87,7 @@ I want AI that stays under human control. Agents should not leave the sandbox th
 Five first-author papers, and the second-author paper closest to where I want to go next. The full list is on the [Publications](/publications/) page.
 
 - **Cautious Next Token Prediction**<br>
-  *ACL 2025* · First author, from my Adobe Photoshop internship<br>
+  *Findings of ACL 2025* · First author, from my Adobe Photoshop internship<br>
   A training-free decoding strategy. When prediction entropy is high, the model samples several continuations and keeps the one with the lowest perplexity.<br>
   [[Paper](https://www.arxiv.org/pdf/2507.03038)] [[Code](https://github.com/wyzjack/CNTP)]
 

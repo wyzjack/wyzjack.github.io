@@ -95,5 +95,4 @@ author_profile: true
 | [Journal of Big Data](https://journalofbigdata.springeropen.com/) | - |
 | [International Journal of Fuzzy Systems](https://www.springer.com/journal/40815) | IJFS |
 | [IEEE Transactions on Intelligent Vehicles](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857) | TIV |
-| [IEEE Computational Intelligence Magazine](https://cis.ieee.org/publications/ci-magazine) | CIM |
 
