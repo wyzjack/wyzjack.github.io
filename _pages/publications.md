@@ -43,7 +43,7 @@ Xuan Shen, **Yizhou Wang**, Yufa Zhou, Xiangxi Shi, Pu Zhao, Yanzhi Wang, Jiuxia
 
 **Hierarchical Visual Agent: Managing Contexts in Joint Image-Text Space for Advanced Chart Reasoning**  
 Qihua Dong, Ruozhen He, Junwen Chen, **Yizhou Wang**, Xu Ma, Songyao Jiang and Yun Fu  
-*Annual Meeting of the Association for Computational Linguistics (**ACL**)*, 2026  
+*Findings of the Association for Computational Linguistics (**Findings of ACL**)*, 2026  
 [[Paper](https://arxiv.org/pdf/2605.04304)]
 
 **Revealing the Seen, Imagining the Beyond: A Survey of Image-Grounded Chain-of-Thought Reasoning in Multimodal LLMs**  
@@ -54,7 +54,7 @@ Qihua Dong, Yitian Zhang, Huimin Zeng, **Yizhou Wang**, Jianglin Lu, Kuo Yang an
 
 **Distorted or Fabricated? A Survey on Hallucination in Video LLMs**  
 Yiyang Huang, Yitian Zhang, **Yizhou Wang**, Mingyuan Zhang, Liang Shi, Huimin Zeng and Yun Fu  
-*Annual Meeting of the Association for Computational Linguistics (**ACL**)*, 2026  
+*Findings of the Association for Computational Linguistics (**Findings of ACL**)*, 2026  
 [[Paper](https://arxiv.org/pdf/2604.12944)] [[Code](https://github.com/hukcc/Awesome-Video-Hallucination)]  
 
 
@@ -93,7 +93,7 @@ Jianglin Lu, Hailing Wang, Yi Xu, **Yizhou Wang**, Kuo Yang and Yun Fu
 
 **Cautious Next Token Prediction**  
 **Yizhou Wang**, Lingzhi Zhang, Yue Bai, Mang Tik Chiu, Zhengmian Hu, Mingyuan Zhang, Qihua Dong, Yu Yin, Sohrab Amirghodsi and Yun Fu  
-*Annual Meeting of the Association for Computational Linguistics (**ACL**)*, 2025  
+*Findings of the Association for Computational Linguistics (**Findings of ACL**)*, 2025  
 [[Paper](https://www.arxiv.org/pdf/2507.03038)] [[Code](https://github.com/wyzjack/CNTP)]
 
 **Towards Zero-shot 3D Anomaly Localization** *(Oral, top 8%)*  
@@ -175,31 +175,41 @@ ICLR 2026 rejected
 [[Paper](https://openreview.net/forum?id=4r3zsJBBla)]
 
 **Unveiling the Unseen: A Comprehensive Survey on Explainable Anomaly Detection in Images and Videos**  
-**Yizhou Wang**\*, Dongliang Guo\*, Sheng Li, Octavia Campus, and Yun Fu  
+**Yizhou Wang**\*, Dongliang Guo\*, Sheng Li, Octavia Camps, and Yun Fu  
 Major Revision at *TPAMI*  
 [[arXiv](https://arxiv.org/pdf/2302.06670.pdf)] [[Code](https://github.com/wyzjack/Awesome-XAD)]
 
 **Rethinking Adam: A Twofold Exponential Moving Average Approach**  
-**Yizhou Wang**\*, Yue Kang\*, Can Qin, Huan Wang, Yi Xu, Yulun Zhang and Yun Fu  
+**Yizhou Wang**, Yue Kang, Can Qin, Huan Wang, Yi Xu, Yulun Zhang and Yun Fu  
 [[arXiv](https://arxiv.org/pdf/2106.11514.pdf)] [[Code](https://github.com/wyzjack/AdaM3)]
 
 **Trajectory Prediction Meets Large Language Models: A Survey**  
-Yi Xu, Ruining Yang, Yitian Zhang, **Yizhou Wang**, Jianglin Lu, Mingyuan Zhang, Lili Su, Yun Fu  
+Yi Xu, Ruining Yang, Yitian Zhang, Jianglin Lu, Mingyuan Zhang, **Yizhou Wang**, Lili Su, Yun Fu  
 Under review  
 [[arXiv](https://arxiv.org/pdf/2506.03408)] [[Code](https://github.com/colorfulfuture/Awesome-Trajectory-Motion-Prediction-Papers)]
 
 **Boosting Large Language Models with Mask Fine-Tuning**  
-Mingyuan Zhang\*, Yue Bai\*, Huan Wang, **Yizhou Wang**, Qihua Dong, Yun Fu  
+Mingyuan Zhang, Yue Bai, Huan Wang, **Yizhou Wang**, Qihua Dong, Yitian Zhang, Yun Fu  
 Under review  
 [[arXiv](https://www.arxiv.org/pdf/2503.22764)] [[Code](https://github.com/Ming-K9/MFT)]
+
+**RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding**  
+Yiyang Huang, Yitian Zhang, **Yizhou Wang**, Jianglin Lu, Qihua Dong, Hailing Wang, Huimin Zeng, Mingyuan Zhang and Yun Fu  
+arXiv:2610.08954, 2026  
+[[arXiv](https://arxiv.org/pdf/2610.08954)]
+
+**MUSE: A Unified Agentic Harness for MLLMs**  
+Jianglin Lu\*, Hailing Wang\*, Xu Ma, Qihua Dong, Mingyuan Zhang, **Yizhou Wang** and Yun Fu  
+arXiv:2606.03005, 2026  
+[[arXiv](https://arxiv.org/pdf/2606.03005)]
 
 
 ---
 
-## Edited Book
+## Edited Volume
 
-**Human Activity Recognition and Anomaly Detection---4th International Workshop, DL-HAR 2024, and First International Workshop, ADFM 2024, Held in Conjunction with IJCAI 2024, Jeju, South Korea, August 3–9, 2024, Revised Selected Papers**  
-Kuan-Chuan Peng, **Yizhou Wang**, Ziyue Li, Zhenghua Chen, Jianfei Yang, Sungho Suh, Min Wu (Editors)  
-*Part of the book series: Communications in Computer and Information Science (CCIS, volume 2201)*  
-*Workshop proceedings, held in conjunction with IJCAI 2024*  
+**Human Activity Recognition and Anomaly Detection: DL-HAR 2024 and ADFM 2024, Held in Conjunction with IJCAI 2024**  
+Kuan-Chuan Peng, **Yizhou Wang**, Ziyue Li, Zhenghua Chen, Jianfei Yang, Sungho Suh, Min Wu (Eds.)  
+*Communications in Computer and Information Science (**CCIS**)*, vol. 2201, Springer, 2024  
+DOI: [10.1007/978-981-97-9003-6](https://doi.org/10.1007/978-981-97-9003-6)  
 [[Book](https://link.springer.com/book/10.1007/978-981-97-9003-6)]

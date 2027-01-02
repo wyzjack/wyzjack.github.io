@@ -9,7 +9,7 @@ author_profile: true
 
 | Year | Award |
 |------|-------|
-| 2025 | **Best Reviewer Award** at AISTATS 2025 (126 recipients worldwide) |
+| 2025 | **AISTATS 2025 Best Reviewer Award** (top ~4%, 126 of 3,120 reviewers) |
 | 2024 | SDM Doctoral Forum Travel Award |
 | 2022 | IEEE ICDM Student Travel Award |
 | 2022 | SIGIR Student Travel Grant |

@@ -8,8 +8,8 @@ author_profile: true
 ## Industry Experience
 
 <div class="experience-item">
-  <h3>Adobe Photoshop, Seattle, U.S.</h3>
-  <p class="experience-meta"><strong>Research Scientist/Engineer</strong> &nbsp;|&nbsp; Feb 2026 - Present</p>
+  <h3>Adobe Photoshop, Cambridge, MA</h3>
+  <p class="experience-meta"><strong>Research Scientist/Engineer, Applied Research</strong> &nbsp;|&nbsp; Feb 2026 - Present</p>
   <p>
     Applied research on instruction-guided image segmentation and generative removal. The model removes an object together with the effects it causes, including shadows, reflections, and other related elements.
   </p>
